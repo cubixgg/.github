@@ -5,6 +5,7 @@ This is our GitHub organization. We write most of what runs our network ourselve
 ## cubix.gg is currently in progress
 
 What we are building on top of all this stays a surprise. Until then: [cubix.gg](https://cubix.gg)
+What we are building on top of all this stays a surprise. Until then, visit [cubix.gg](https://cubix.gg) or join us on [Discord](https://discord.cubix.gg).
 
 ## Our stack
 
