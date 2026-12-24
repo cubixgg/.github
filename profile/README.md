@@ -1,6 +1,6 @@
 # cubix.gg is a Minecraft network, built from the block up
 
-This is our GitHub organization. We write most of what runs our network ourselves, from the proxy plugins to the platform underneath.
+This is our GitHub organization. We write most of what runs our network ourselves, from the plugins to the platform underneath.
 
 ## cubix.gg is currently in progress
 
